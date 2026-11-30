@@ -33,7 +33,7 @@ Dans cette étape, tu vas permettre aux joueurs de choisir différents **types d
 >
 > ```blocks3
 > when this sprite clicked
-> +broadcast type de gâteau v)
+> +broadcast (type de gâteau v)
 > change y by (1)
 > play sound (Crank v) until done
 > change y by (-1)

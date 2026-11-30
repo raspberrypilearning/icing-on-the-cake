@@ -72,7 +72,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 
 > [!TASK]
 >
-> Ajoute un bloc `si alors sinon`{:class="block3control"} pour que le sprite se cache si sa `position y`{:class="block3motion"} est supérieure à `125`. Sinon, il apparaît.
+> Ajoute un bloc `si alors sinon`{:class="block3control"} pour que le sprite se cache si sa `ordonnée y`{:class="block3motion"} est supérieure à `125`. Sinon, il apparaît.
 >
 > ```blocks3
 > when green flag clicked
