@@ -33,7 +33,7 @@ Dans cette étape, tu vas permettre aux joueurs de choisir différents **types d
 >
 > ```blocks3
 > when this sprite clicked
-> +broadcast (cake type v)
+> +broadcast type de gâteau v)
 > change y by (1)
 > play sound (Crank v) until done
 > change y by (-1)
@@ -69,7 +69,7 @@ Ensuite, crée différents types de gâteaux avec de nouveaux costumes.
 >
 > ```blocks3
 > when green flag clicked
-> +set [cake type v] to (1)
+> +set [type de gâteau v] to (1)
 > erase all
 > go to x: (0) y: (-100)
 > hide
@@ -81,7 +81,7 @@ Ensuite, crée différents types de gâteaux avec de nouveaux costumes.
 > Ajoute un bloc `quand je reçois`{:class="block3events"} et choisis le message **type de gâteau**. Ajoute le `costume suivant`{:class="block3looks"} pour remplacer le costume actuel par le suivant, puis y appliquer les décorations.
 >
 > ```blocks3
-> when I receive (cake type v)
+> when I receive (type de gâteau v)
 > erase all
 > next costume
 > stamp

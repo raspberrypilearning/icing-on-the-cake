@@ -37,7 +37,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 >
 > ```blocks3
 > when this sprite clicked
-> broadcast (strawberry v)
+> broadcast (fraise v)
 > ```
 
 > [!TASK]
@@ -48,7 +48,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 >
 > ```blocks3
 > when this sprite clicked
-> broadcast (strawberry v)
+> broadcast (fraise v)
 > +change y by (1)
 > +play sound (Crank v) until done
 > +change y by (-1)
@@ -77,14 +77,14 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (pointeur de souris v)
 > if <mouse down?> then
 > if <touching color [#7d3a1f]?> then
 > play sound (Pop v) until done
 > stamp
 > end
 > end
-> +if <(y position) > (125)> then
+> +if <(ordonnée y) > (125)> then
 > hide
 > else
 > show

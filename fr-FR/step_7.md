@@ -9,8 +9,8 @@ Dans cette étape, tu vas faire en sorte que ton sprite **Garnitures** change de
 > Dans le sprite **Garnitures**, ajoute un bloc `quand je reçois`{:class="block3events"}. Cela `basculera le costume`{:class="block3looks"} sur le costume correspondant.
 >
 > ```blocks3
-> when I receive (strawberry v)
-> switch costume to (strawberry v)
+> when I receive (fraise v)
+> switch costume to (Fraise v)
 > ```
 
 > [!TASK]

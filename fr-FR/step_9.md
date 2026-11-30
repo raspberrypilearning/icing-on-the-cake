@@ -27,12 +27,12 @@ Dans cette étape, tu vas ajouter des commentaires qui s’affichent dans des bu
 
 > [!TASK]
 >
-> Dans le menu `Variables`{:class="block3variables"}, crée une nouvelle variable et nomme-la `compteur de clics`{:class="block3variables"}.
+> Dans le menu `Variables`{:class="block3variables"}, crée une nouvelle variable et nomme-la `compteur clic`{:class="block3variables"}.
 >
 > ```blocks3
 > when green flag clicked
 > hide
-> +set [click counter v] to (0)
+> +set [compteur clic v] to (0)
 > ```
 
 > [!TASK]
@@ -41,14 +41,14 @@ Dans cette étape, tu vas ajouter des commentaires qui s’affichent dans des bu
 >
 > ```blocks3
 > when green flag clicked
-> set [click counter v] to (0)
+> set [compteur clic v] to (0)
 > hide
 > +forever
-> if <(click counter) > (19)> then
+> if <(compteur clic) > (19)> then
 > next costume
 > show
 > wait (2) seconds
-> set [click counter v] to (0)
+> set [compteur clic v] to (0)
 > hide
 > end
 > end
@@ -60,15 +60,15 @@ Dans cette étape, tu vas ajouter des commentaires qui s’affichent dans des bu
 >
 > ```blocks3
 > when green flag clicked
-> set [click counter v] to (0)
+> set [compteur clic v] to (0)
 > hide
 > forever
-> if <(click counter) > (19)> then
+> if <(compteur clic) > (19)> then
 > next costume
 > show
 > +start sound (Wand v)
 > wait (2) seconds
-> set [click counter v] to (0)
+> set [compteur clic v] to (0)
 > hide
 > end
 > end
@@ -85,11 +85,11 @@ Dans cette étape, tu vas ajouter des commentaires qui s’affichent dans des bu
 > Ajoute un bloc `ajouter () à ()`{:class="block3variables"} pour augmenter la valeur de la variable `compteur de clics`{:class="block3variables"} de `1` chaque fois qu’une garniture est ajoutée au gâteau.
 >
 > ```blocks3
-> si <touching color [#7d3a1f]?> alors
-> jouer le son (Pop v) jusqu'au bout
-> estampiller
-> +ajouter (1) au [compteur de clics v] 
-> fin
+> if <touching color [#7d3a1f]?> then
+> play sound (Pop v) until done
+> stamp
+> +change [compteur clic v] by (1)
+> end
 > ```
 
 **Test :** clique sur le drapeau vert et décore ton gâteau. Tu verras apparaître de jolis commentaires pour t’encourager.

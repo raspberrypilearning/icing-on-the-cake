@@ -35,7 +35,7 @@ Dans cette étape, tu vas faire ta première **garniture**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (pointeur de souris v)
 > end
 > ```
 
@@ -54,7 +54,7 @@ Dans cette étape, tu vas faire ta première **garniture**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (pointeur de souris v)
 > +if <mouse down?> then
 > stamp
 > end
@@ -78,7 +78,7 @@ Dans cette étape, tu vas faire ta première **garniture**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (pointeur de souris v)
 > if <mouse down?> then
 > +play sound (Pop v) until done
 > stamp
