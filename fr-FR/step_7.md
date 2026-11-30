@@ -6,7 +6,7 @@ Dans cette étape, tu vas faire en sorte que ton sprite **Garnitures** change de
 >
 > ![Le sprite Garnitures.](images/sprite-toppings.png){:width="150px"}
 >
-> Dans le sprite **Garnitures**, ajoute un bloc `quand je reçois`{:class="block3events"}. Cela `basculera le costume `{:class="block3looks"} sur le costume correspondant.
+> Dans le sprite **Garnitures**, ajoute un bloc `quand je reçois`{:class="block3events"}. Cela `basculera le costume`{:class="block3looks"} sur le costume correspondant.
 >
 > ```blocks3
 > when I receive (strawberry v)

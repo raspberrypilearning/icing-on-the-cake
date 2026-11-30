@@ -24,7 +24,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 
 > [!TASK]
 >
-> Dans l'onglet **Code**, ajoute un bloc `aller à x: `{:class="block3motion"} pour que le bouton commence à la même place à chaque fois. Tes chiffres doivent correspondre à l'endroit où tu as placé le bouton.
+> Dans l'onglet **Code**, ajoute un bloc `aller à x:`{:class="block3motion"} pour que le bouton commence à la même place à chaque fois. Tes chiffres doivent correspondre à l'endroit où tu as placé le bouton.
 >
 > ```blocks3
 > when green flag clicked
@@ -72,7 +72,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 
 > [!TASK]
 >
-> Ajoute un bloc `si alors sinon`{:class="block3control"} pour que le sprite se cache si sa `position y `{:class="block3motion"} est supérieure à `125`. Sinon, il apparaît.
+> Ajoute un bloc `si alors sinon`{:class="block3control"} pour que le sprite se cache si sa `position y`{:class="block3motion"} est supérieure à `125`. Sinon, il apparaît.
 >
 > ```blocks3
 > when green flag clicked
