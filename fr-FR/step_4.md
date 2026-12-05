@@ -21,7 +21,7 @@ En ce moment, tes garnitures apparaissent partout où tu cliques. Dans cette ét
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (pointeur de souris v)
+> go to (mouse-pointer v)
 > if <mouse down?> then
 > +if <touching color [#7d3a1f]?> then
 > play sound (Pop v) until done

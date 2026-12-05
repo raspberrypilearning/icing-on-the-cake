@@ -26,11 +26,3 @@
 >
 > Si tu changes la couleur du glaçage, vérifie que le bloc `couleur touchée`{:class="block3sensing"} de tes garnitures utilise toujours la bonne couleur, afin qu'elles puissent continuer à s'appliquer sur le gâteau.
 
-***
-Ce projet a été traduit par des bénévoles:
-
-Michel Arnols
-
-Jonathan Vannieuwkerke
-
-Grâce aux bénévoles, nous pouvons donner aux gens du monde entier la chance d'apprendre dans leur propre langue. Vous pouvez nous aider à atteindre plus de personnes en vous portant volontaire pour la traduction - plus d'informations sur [rpf.io/translate](https://rpf.io/translate).
