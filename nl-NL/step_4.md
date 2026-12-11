@@ -39,7 +39,7 @@ Je kunt nu overal waar je klikt je toppings stempelen. In deze stap zorg je ervo
 
 > [!TIP]
 >
-> **Stop your project** by clicking the red octagon.
+> **Stop je project** door op de rode achthoek te klikken.
 >
 > ![De rode stopknop.](images/stop-button.png){:width="250px"}
 
