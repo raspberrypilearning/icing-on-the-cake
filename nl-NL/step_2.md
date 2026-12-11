@@ -49,7 +49,7 @@ In deze stap maak je je eerste **topping**.
 
 > [!TASK]
 >
-> Voeg een `als dan`{:class="block3control"} blok toe binnen de lus die controleert of de muis ingedrukt?{:class="block3sensing"} is en vervolgens **stempelt**.
+> Voeg een `als dan`{:class="block3control"} blok toe binnen de lus die controleert of de `muis ingedrukt?`{:class="block3sensing"} is en vervolgens **stempelt**.
 >
 > ```blocks3
 > when green flag clicked
