@@ -39,7 +39,7 @@ Right now your topping stamps anywhere you click. In this step, you'll make it s
 
 > [!TIP]
 >
-> **Stop your project** by clicking the red hexegan.
+> **Stop your project** by clicking the red octagon.
 >
 > ![The red stop button.](images/stop-button.png){:width="250px"}
 
