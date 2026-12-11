@@ -37,7 +37,7 @@ In deze stap maak je een knop voor een van de toppings.
 >
 > ```blocks3
 > when this sprite clicked
-> broadcast (strawberry v)
+> broadcast (aardbei v)
 > ```
 
 > [!TASK]
@@ -48,7 +48,7 @@ In deze stap maak je een knop voor een van de toppings.
 >
 > ```blocks3
 > when this sprite clicked
-> broadcast (strawberry v)
+> broadcast (aardbei v)
 > +change y by (1)
 > +play sound (Crank v) until done
 > +change y by (-1)
@@ -77,14 +77,14 @@ In deze stap maak je een knop voor een van de toppings.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (muisaanwijzer v)
 > if <mouse down?> then
 > if <touching color [#7d3a1f]?> then
 > play sound (Pop v) until done
 > stamp
 > end
 > end
-> +if <(y position) > (125)> then
+> +if <(y-positie) > (125)> then
 > hide
 > else
 > show

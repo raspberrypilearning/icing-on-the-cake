@@ -32,7 +32,7 @@ In deze stap voeg je pop-upberichten toe die de speler aanmoedigen.
 > ```blocks3
 > when green flag clicked
 > hide
-> +set [click counter v] to (0)
+> +set [klikkenteller v] to (0)
 > ```
 
 > [!TASK]
@@ -41,14 +41,14 @@ In deze stap voeg je pop-upberichten toe die de speler aanmoedigen.
 >
 > ```blocks3
 > when green flag clicked
-> set [click counter v] to (0)
+> set [klikkenteller v] to (0)
 > hide
 > +forever
-> if <(click counter) > (19)> then
+> if <(klikkenteller) > (19)> then
 > next costume
 > show
 > wait (2) seconds
-> set [click counter v] to (0)
+> set [klikkenteller v] to (0)
 > hide
 > end
 > end
@@ -60,15 +60,15 @@ In deze stap voeg je pop-upberichten toe die de speler aanmoedigen.
 >
 > ```blocks3
 > when green flag clicked
-> set [click counter v] to (0)
+> set [klikkenteller v] to (0)
 > hide
 > forever
-> if <(click counter) > (19)> then
+> if <(klikkenteller) > (19)> then
 > next costume
 > show
 > +start sound (Wand v)
 > wait (2) seconds
-> set [click counter v] to (0)
+> set [klikkenteller v] to (0)
 > hide
 > end
 > end
@@ -88,7 +88,7 @@ In deze stap voeg je pop-upberichten toe die de speler aanmoedigen.
 > if <touching color [#7d3a1f]?> then
 > play sound (Pop v) until done
 > stamp
-> +change [click counter v] by (1)
+> +change [klikkenteller v] by (1)
 > end
 > ```
 

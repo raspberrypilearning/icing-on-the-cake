@@ -33,7 +33,7 @@ Voeg een achtergrond en wat muziek toe die speelt terwijl je de taart versiert.
 > ```blocks3
 > when green flag clicked
 > forever
-> play sound (background music v) until done
+> play sound (achtergrondmuziek v) until done
 > end
 > ```
 

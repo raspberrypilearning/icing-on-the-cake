@@ -33,7 +33,7 @@ In deze stap laat je spelers wisselen tussen verschillende **taartsoorten**, zoa
 >
 > ```blocks3
 > when this sprite clicked
-> +broadcast (cake type v)
+> +broadcast (type taart v)
 > change y by (1)
 > play sound (Crank v) until done
 > change y by (-1)
@@ -69,7 +69,7 @@ Maak vervolgens verschillende soorten taarten met nieuwe uiterlijken.
 >
 > ```blocks3
 > when green flag clicked
-> +set [cake type v] to (1)
+> +set [type taart v] to (1)
 > erase all
 > go to x: (0) y: (-100)
 > hide
@@ -81,7 +81,7 @@ Maak vervolgens verschillende soorten taarten met nieuwe uiterlijken.
 > Voeg een `wanneer ik signaal ontvang`{:class="block3events"} blok toe en kies het **type taart** bericht. Voeg het `volgend uiterlijk`{:class="block3looks"} blok toe, zodat het huidige uiterlijk wordt gewist en het volgende wordt geselecteerd.
 >
 > ```blocks3
-> when I receive (cake type v)
+> when I receive (type taart v)
 > erase all
 > next costume
 > stamp

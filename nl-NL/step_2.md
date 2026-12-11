@@ -35,7 +35,7 @@ In deze stap maak je je eerste **topping**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (muisaanwijzer v)
 > end
 > ```
 
@@ -54,7 +54,7 @@ In deze stap maak je je eerste **topping**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (muisaanwijzer v)
 > +if <mouse down?> then
 > stamp
 > end
@@ -78,7 +78,7 @@ In deze stap maak je je eerste **topping**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (muisaanwijzer v)
 > if <mouse down?> then
 > +play sound (Pop v) until done
 > stamp

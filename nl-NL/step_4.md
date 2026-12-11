@@ -21,7 +21,7 @@ Je kunt nu overal waar je klikt je toppings stempelen. In deze stap zorg je ervo
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (mouse-pointer v)
+> go to (muisaanwijzer v)
 > if <mouse down?> then
 > +if <touching color [#7d3a1f]?> then
 > play sound (Pop v) until done

@@ -9,8 +9,8 @@ In deze stap maak je je **toppings**- tusen uiterlijken wisselen zodat je met ee
 > Voeg in de sprite voor de **toppings** een `wanneer ik signaal ontvang`{:class="block3events"} blok toe. Dit zorgt voor een `verander uiterlijk naar`{:class="block3looks"} het bijpassende uiterlijk.
 >
 > ```blocks3
-> when I receive (strawberry v)
-> switch costume to (strawberry v)
+> when I receive (aardbei v)
+> switch costume to (aardbei v)
 > ```
 
 > [!TASK]
