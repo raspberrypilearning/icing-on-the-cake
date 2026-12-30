@@ -33,7 +33,7 @@ Ajoute un arrière-plan et de la musique qui joue pendant que tu décores le gâ
 > ```blocks3
 > when green flag clicked
 > forever
-> play sound (musique de fond v) until done
+> play sound (background music v) until done
 > end
 > ```
 
