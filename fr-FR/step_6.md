@@ -24,7 +24,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 
 > [!TASK]
 >
-> Dans l'onglet **Code**, ajoute un bloc `aller à x:`{:class="block3motion"} pour que le bouton commence à la même place à chaque fois. Tes chiffres doivent correspondre à l'endroit où tu as placé le bouton.
+> Dans l'onglet **Code**, ajoute un bloc `aller à x: `{:class="block3motion"} pour que le bouton commence à la même place à chaque fois. Tes chiffres doivent correspondre à l'endroit où tu as placé le bouton.
 >
 > ```blocks3
 > when green flag clicked
@@ -37,7 +37,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 >
 > ```blocks3
 > when this sprite clicked
-> broadcast (fraise v)
+> broadcast (strawberry v)
 > ```
 
 > [!TASK]
@@ -48,7 +48,7 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 >
 > ```blocks3
 > when this sprite clicked
-> broadcast (fraise v)
+> broadcast (strawberry v)
 > +change y by (1)
 > +play sound (Crank v) until done
 > +change y by (-1)
@@ -72,19 +72,19 @@ Dans cette étape, tu vas faire un bouton pour une des garnitures.
 
 > [!TASK]
 >
-> Ajoute un bloc `si alors sinon`{:class="block3control"} pour que le sprite se cache si sa `ordonnée y`{:class="block3motion"} est supérieure à `125`. Sinon, il apparaît.
+> Ajoute un bloc `si alors sinon`{:class="block3control"} pour que le sprite se cache si sa `position y `{:class="block3motion"} est supérieure à `125`. Sinon, il apparaît.
 >
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (pointeur de souris v)
+> go to (mouse-pointer v)
 > if <mouse down?> then
 > if <touching color [#7d3a1f]?> then
 > play sound (Pop v) until done
 > stamp
 > end
 > end
-> +if <(ordonnée y) > (125)> then
+> +if <(y position) > (125)> then
 > hide
 > else
 > show
