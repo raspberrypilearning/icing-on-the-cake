@@ -35,7 +35,7 @@ In deze stap maak je je eerste **topping**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (muisaanwijzer v)
+> go to (mouse-pointer v)
 > end
 > ```
 
@@ -49,12 +49,12 @@ In deze stap maak je je eerste **topping**.
 
 > [!TASK]
 >
-> Voeg een `als dan`{:class="block3control"} blok toe binnen de lus die controleert of de `muis ingedrukt?`{:class="block3sensing"} is en vervolgens **stempelt**.
+> Voeg een `als dan`{:class="block3control"} blok toe binnen de lus die controleert of de muis ingedrukt?{:class="block3sensing"} is en vervolgens **stempelt**.
 >
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (muisaanwijzer v)
+> go to (mouse-pointer v)
 > +if <mouse down?> then
 > stamp
 > end
@@ -78,7 +78,7 @@ In deze stap maak je je eerste **topping**.
 > ```blocks3
 > when green flag clicked
 > forever
-> go to (muisaanwijzer v)
+> go to (mouse-pointer v)
 > if <mouse down?> then
 > +play sound (Pop v) until done
 > stamp
